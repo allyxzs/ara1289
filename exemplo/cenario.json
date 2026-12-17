@@ -1,0 +1,9 @@
+{
+  "name": "Nova Checkout Relaunch",
+  "budget": 180000,
+  "weeks": 14,
+  "team": 6,
+  "weeklyCost": 1800,
+  "fixedCosts": 22000,
+  "expectedRevenue": 260000
+}
