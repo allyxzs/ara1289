@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-label="Scenario total cost">
+<rect width="880" height="420" fill="#1d0a1e"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff0f7">ARA 1289 — Scenario total cost vs budget</text>
+<text x="40" y="110" font-family="monospace" font-size="16" fill="#f9a8d4">optimistic</text><rect x="200" y="86" width="289.6" height="36" rx="10" fill="#34d399"/><text x="501.6" y="110" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">140238 (77.9%)</text>
+<text x="40" y="182" font-family="monospace" font-size="16" fill="#f9a8d4">base</text><rect x="200" y="158" width="357.6" height="36" rx="10" fill="#f472b6"/><text x="569.6" y="182" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">173200 (96.2%)</text>
+<text x="40" y="254" font-family="monospace" font-size="16" fill="#f9a8d4">pessimistic</text><rect x="200" y="230" width="500.0" height="36" rx="10" fill="#f87171"/><text x="712.0" y="254" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">242147 (134.5%)</text>
+<line x1="571.7" y1="70" x2="571.7" y2="320" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 6"/><text x="541.7" y="348" font-family="monospace" font-size="15" fill="#ffffff">budget 180000</text>
+</svg>
